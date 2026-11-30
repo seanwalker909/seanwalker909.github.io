@@ -40,7 +40,7 @@ ul.points li::before{content:'▸';position:absolute;left:0;color:var(--accent)}
 <h2>Network &amp; Security Services</h2>
 <ul class="points">
 <li>DNS: Architected a privacy-centric DNS stack utilizing Pi-hole for network-wide ad-blocking, backed by Unbound acting as a recursive DNS resolver to provide local authoritative name resolution and enhanced privacy via DNSSEC validation.</li>
-<li>SearXNG: Architected a privacy-centric search engine SearXNG, implementing custom rate-limiting to prevent bot abuse and ensure service availability.</li>
+<li>Encrypted Offsite Backups: Automated daily pipeline for Vaultwarden — stop/zip/encrypt (openssl aes-256-cbc), rsync to walk3r as a real offsite copy, with verify and restore runbook; runs nightly at 03:30 via cron.</li>
 <li>Service Orchestration: Manage a suite of containerized services, including Vaultwarden (self-hosted password management) and n8n (for home automation), utilizing Nginx as a reverse proxy for secure TLS termination and traffic routing.</li>
 </ul>
 </section>
